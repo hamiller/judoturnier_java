@@ -62,8 +62,8 @@ preload-test-images:
           echo "$(date -Iseconds) Finished pulling Docker image $image"
         fi
       }
-      preload_image postgres:17.10
-      preload_image quay.io/keycloak/keycloak:26.7.0
+      preload_image postgres:17.11
+      preload_image quay.io/keycloak/keycloak:26.7.5
   tags:
     - default-docker-runner
 

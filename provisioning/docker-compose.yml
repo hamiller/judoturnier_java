@@ -2,7 +2,7 @@
 ## wird nur einmalig manuell auf dem Cloud-Host benötigt
 services:
   webserver:
-    image: nginx:1.31.3-alpine3.24-slim
+    image: nginx:1.31.7-alpine3.24-slim
     network_mode: host
     ports:
       - 80:80

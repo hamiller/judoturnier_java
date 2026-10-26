@@ -16,7 +16,7 @@ RUN $JAVA_HOME/bin/jlink \
          --output /optimized-jdk-21
 
 # Second stage, Use the custom JRE and build the app image
-FROM alpine:3.24.1
+FROM alpine:3.24.3
 
 # Fix: Install glibc (benötigt für Java)
 RUN apk add --no-cache libc6-compat
